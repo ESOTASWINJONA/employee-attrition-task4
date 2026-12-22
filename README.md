@@ -73,3 +73,7 @@ Open `visualisations.ipynb` and run the cells.
 - `report.html` – Exported HTML report.
 - `summary.md` – Summary of findings and recommendations.
 - `requirements.txt` – Required Python packages.
+
+## Project Status
+
+Task 4 completed. Report and presentation prepared.
